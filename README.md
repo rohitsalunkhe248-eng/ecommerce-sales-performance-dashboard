@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard analysing online sales across channels, categories, customer groups and Indian states (2022).
 
-![Dashboard preview](images/ecommerce-sales-performance-dashboard.png)
+![Dashboard preview](ecommerce-sales-performance-dashboard.png)
 
 ## Objective
 Find out what sells, who buys, where they are and which channels bring in the most sales.
